@@ -9,7 +9,7 @@ import java.net.URLEncoder
 class BeispielArchivProvider : MainAPI() {
     override var mainUrl = "https://archive.org"
     override var name = "Beispiel: Internet Archive"
-    override var lang = "en"
+    override var lang = "de"
     override val supportedTypes = setOf(TvType.Movie)
     override val hasMainPage = true
 
