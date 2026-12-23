@@ -1,0 +1,6 @@
+{
+  "name": "Ben",
+  "description": "Meine Extensions",
+  "manifestVersion": 1,
+  "pluginLists": ["https://raw.githubusercontent.com/callistoben/Cloudstreamm/builds/plugins.json"]
+}

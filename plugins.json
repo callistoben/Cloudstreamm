@@ -1,0 +1,22 @@
+[
+    {
+        "url": "https://raw.githubusercontent.com/callistoben/Cloudstreamm/builds/BeispielArchiv.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "BeispielArchiv",
+        "internalName": "BeispielArchiv",
+        "authors": [
+            "Ben"
+        ],
+        "description": "Beispiel: alte Filme vom Internet Archive (JSON-API statt HTML)",
+        "fileSize": 14937,
+        "repositoryUrl": "https://github.com/callistoben/Cloudstreamm",
+        "language": "en",
+        "tvTypes": [
+            "Movie"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=archive.org&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-cb712f5789cae1e8c00ae069a30135f1e4ab6c478a187121059690723165953d"
+    }
+]
